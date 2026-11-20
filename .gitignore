@@ -1,0 +1,45 @@
+# Dependencies
+node_modules
+
+# Next.js / Vercel
+.next
+.swc
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets (keep .env.example committed)
+.env*
+!.env.example
+
+# Database dumps and backups (they hold the encrypted pictures and their fingerprints).
+# Not a blanket *.sql: db/migrations/*.sql must stay committed.
+*.dump
+*.sql.gz
+*.sql.zip
+backup*.sql
+dump*.sql
+*.bak
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Tests
+test-results
+playwright-report
+/blob-report
+coverage
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Claude Code personal settings
+.claude/settings.local.json

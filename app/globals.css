@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Design tokens: keep in sync with docs/design/tokens.md (Figma) */
+:root {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #4f46e5;
+  --accent-text: #ffffff;
+  --danger: #e11d48;
+  --danger-text: #ffffff;
+  --border: #e2e8f0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0f1a;
+    --surface: #121826;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --accent: #818cf8;
+    --accent-text: #0b0f1a;
+    --danger: #fb7185;
+    --danger-text: #0b0f1a;
+    --border: #1f2937;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-text);
+  --color-danger: var(--danger);
+  --color-danger-fg: var(--danger-text);
+  --color-line: var(--border);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
